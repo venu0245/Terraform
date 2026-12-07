@@ -1,0 +1,30 @@
+### TERRAFORM(HCL) Hashicorp configration language
+* To create infrastructure (Iac)
+* To create infrastructure across multi-regions in that avalibilityzones
+* developers push the code and compiling the code 
+* To bulid the dev envnirnoments if their is no customers
+* created to reusable packers images for customers
+* created  to stable envirnoments for demoing products
+* terraform is used for build the envirnoments
+* Terraform Provider supported for AWS,AZURE,GOOGLE  OracleCloud 
+* Terrraform providers in that no.of resoures like ec2,s3,vpc,subnet,securitygroups ...etc
+* build envirnoments is urls/ip addresses of the virtual machine
+* thousands of providers in that multiple resources like ec2,s3,vpc...etc
+* terraform 
+  .providers=> To build the envirnoments
+  .resources=> create the aws resource
+  .o/p=> to colled the providers 
+
+* Data source to pull the aws providers
+* variables can be used as aws providers and resources 
+* $ ssh -i "terraform.pem" ubuntu@ec2-13-54-174-157.ap-southeast-2.compute.amazonaws.com
+
+#### Installation for terraform
+ ```
+ choco install terraform -y
+ terraform --version
+ terraform init
+ terraform --help
+ terraform validate --help
+ terraform validate -var "accesskey=accesskey -var "secretkey=secrtkey <file_name>
+ ```

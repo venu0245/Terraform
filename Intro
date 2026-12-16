@@ -17,7 +17,7 @@
 
 * Data source to pull the aws providers
 * variables can be used as aws providers and resources 
-* $ ssh -i "terraform.pem" ubuntu@ec2-13-54-174-157.ap-southeast-2.compute.amazonaws.com
+* $ ssh -i "terraform.pem" ubuntu@ec2_ip_ap-southeast-2.compute.amazonaws.com
 
 #### Installation for terraform
  ```
@@ -83,6 +83,6 @@ resource "aws_security_group" "my" {
   subnet_id = var.aws_default_subnet
 }
   ``` 
-![preview](images/terraform.PNG)  
+ ![preview](images/terraform.PNG)  
 
-![preview](images/terraform1.PNG)
+ ![preview](images/terraform1.PNG)

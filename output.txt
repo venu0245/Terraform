@@ -1,0 +1,23 @@
+output "imstance_id" {
+  value = "${aws_instance.new.id}"
+}
+
+output "key_name" {
+  value = "${aws_instance.new.key_name}"
+  
+}
+
+output "privateip" {
+  value = "${aws_instance.new.private_ip}"
+  
+}
+
+output "ami" {
+  value = "${aws_instance.new.ami}"
+  
+}
+
+output "aws_security_group" {
+  value = "${aws_instance.new.security_groups }"
+  
+}

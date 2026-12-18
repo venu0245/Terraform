@@ -1,0 +1,39 @@
+
+variable "region" {
+  default = "var.region"
+  
+}
+variable "access_key" {
+  default = "var.accesskey"
+  
+}
+
+variable "secret_key" {
+  default = "var.secretkey"
+  
+}
+
+variable "imageid" {
+  default = "var.imageid"
+
+}
+
+
+variable "key" {
+  default = "terraform"
+}
+variable "instance_type" {
+  default = "t3.micro"
+}
+
+variable "security_groups" {
+  default = ["ALLOW ALL N PING"]
+}
+variable "aws_default_vpc" {
+  default = "default vpc"
+  
+}
+variable "aws_default_subnet" {
+  default = "default_subnet"
+  
+}
